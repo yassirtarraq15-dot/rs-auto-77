@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Léa pour RS AUTO 77</title>
+<meta name="description" content="Vos vidéos TikTok : ce qui marche, le programme de la semaine, les scripts et une vidéo déjà montée.">
+<meta property="og:title" content="Léa pour RS AUTO 77">
+<meta property="og:description" content="Vos vidéos TikTok : ce qui marche, le programme de la semaine, les scripts et une vidéo déjà montée.">
+<meta property="og:image" content="https://yassirtarraq15-dot.github.io/rs-auto-77/apercu-lien.jpg">
+<meta property="og:url" content="https://yassirtarraq15-dot.github.io/rs-auto-77/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Mise en page : une seule colonne de lecture (≈ 720 px) ; la vidéo et le programme élargissent à 1040 px. Couleurs du logo de RS AUTO 77 (bleu, violet, rose) et rouge de ses étiquettes de prix. */
+:root {
+  --bg: #f3f5f9; --surface: #ffffff; --ink: #0f1728; --muted: #586379; --line: #dde2ea;
+  --red: #d7262f; --red-ink: #ffffff; --blue: #4f46e5; --blue-soft: #a5b0f0; --blue-wash: #eef0ff;
+  --display: "Archivo", "Arial Narrow", Arial, sans-serif;
+  --text: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0a1120; --surface: #121b2f; --ink: #e8ecf4; --muted: #9aa6bd; --line: #26324b;
+  --red: #ff4b54; --red-ink: #1a0507; --blue: #8f9bff; --blue-soft: #3d3f8f; --blue-wash: #1a1c46; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0a1120; --surface: #121b2f; --ink: #e8ecf4; --muted: #9aa6bd; --line: #26324b;
+  --red: #ff4b54; --red-ink: #1a0507; --blue: #8f9bff; --blue-soft: #3d3f8f; --blue-wash: #1a1c46; color-scheme: dark; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font-family: var(--text); font-size: 16px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 56px; }
+.wrap { max-width: 1040px; margin: 0 auto; display: grid; gap: 56px; }
+.read { max-width: 720px; }
+.flag { height: 6px; background: linear-gradient(90deg, #60a5fa, #8b5cf6 55%, #ec4899); }
+header { display: grid; gap: 14px; padding-top: 36px; }
+.eyebrow { font-family: var(--display); font-stretch: 85%; font-weight: 700; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; }
+h1 { font-weight: 900; font-stretch: 75%; font-size: clamp(38px, 7vw, 64px); line-height: .98; letter-spacing: -.01em; text-transform: uppercase; }
+h1 em { font-style: normal; color: var(--red); }
+h2 { font-weight: 800; font-stretch: 80%; font-size: clamp(26px, 4vw, 34px); line-height: 1.05; text-transform: uppercase; }
+h3 { font-weight: 800; font-stretch: 85%; font-size: 20px; line-height: 1.2; }
+p { margin: 0; }
+.lead { font-size: 18px; color: var(--muted); max-width: 62ch; }
+section { display: grid; gap: 20px; }
+.section-head { display: grid; gap: 8px; }
+.section-head p { color: var(--muted); max-width: 62ch; }
+
+/* Chiffres clés */
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 2px; }
+.tile b { font-family: var(--display); font-stretch: 80%; font-weight: 900; font-size: 32px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.tile span { color: var(--muted); font-size: 14px; }
+.tile.alert { border-color: var(--red); }
+.tile.alert b { color: var(--red); }
+
+/* Constats */
+.finding { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 18px 16px; display: grid; gap: 10px; min-width: 0; align-content: start; }
+.finding .todo { border-top: 1px dashed var(--line); padding-top: 10px; font-weight: 600; }
+.finding .todo::before { content: "À faire : "; color: var(--red); font-family: var(--display); font-stretch: 85%; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; font-size: 14px; }
+.findings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.finding.wide { grid-column: 1 / -1; }
+.note { color: var(--muted); font-size: 14px; }
+details { font-size: 14px; color: var(--muted); }
+details summary { cursor: pointer; }
+details table { border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+details td, details th { padding: 3px 10px 3px 0; text-align: left; border-bottom: 1px solid var(--line); }
+
+/* Graphiques */
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart .axis { fill: var(--muted); font: 12px var(--text); font-variant-numeric: tabular-nums; }
+.chart .grid { stroke: var(--line); stroke-width: 1; }
+.chart .lbl { fill: var(--ink); font: 600 12px var(--text); font-variant-numeric: tabular-nums; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--surface); font-size: 13px; padding: 6px 9px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, -115%); }
+
+/* Programme */
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+table.plan { width: 100%; border-collapse: collapse; min-width: 620px; }
+table.plan th, table.plan td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.plan th { font-family: var(--display); font-stretch: 85%; font-weight: 800; text-transform: uppercase; font-size: 13px; letter-spacing: .06em; color: var(--muted); }
+table.plan tr:last-child td { border-bottom: 0; }
+table.plan .when { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; }
+table.plan .why { color: var(--muted); font-size: 14px; }
+.pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--red); color: var(--red-ink); margin-left: 6px; vertical-align: 1px; }
+
+/* Vidéo */
+.video-row { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 28px; align-items: start; }
+.phone { background: #000; border-radius: 26px; padding: 10px; border: 1px solid var(--line); max-width: 320px; width: 100%; }
+.phone video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 18px; background: #000; max-width: 100%; }
+.video-text { display: grid; gap: 14px; min-width: 0; }
+.video-text ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+
+/* Scripts */
+.scripts { display: grid; gap: 18px; }
+.script { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.script-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; padding: 14px 18px; background: var(--blue-wash); border-bottom: 1px solid var(--line); }
+.script-head .day { font-family: var(--display); font-stretch: 85%; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; color: var(--blue); }
+.script-body { padding: 16px 18px 18px; display: grid; gap: 12px; }
+.row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 16px; }
+.row > b { font-family: var(--display); font-stretch: 85%; font-weight: 800; text-transform: uppercase; font-size: 13px; letter-spacing: .05em; color: var(--muted); padding-top: 2px; }
+.row ol { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+.onscreen { font-family: var(--display); font-stretch: 80%; font-weight: 900; text-transform: uppercase; letter-spacing: .01em; }
+.caption { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; white-space: pre-line; }
+.copy { justify-self: start; font: 600 13px var(--text); color: var(--blue); background: transparent; border: 1px solid var(--blue); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+.copy:focus-visible, details summary:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.tags { color: var(--blue); font-weight: 600; overflow-wrap: anywhere; }
+
+footer { display: grid; gap: 6px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; }
+
+@media (max-width: 820px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .findings { grid-template-columns: minmax(0, 1fr); }
+  .video-row { grid-template-columns: minmax(0, 1fr); }
+  .phone { margin: 0 auto; }
+}
+@media (max-width: 520px) {
+  .row { grid-template-columns: minmax(0, 1fr); }
+  .tile b { font-size: 26px; }
+}
+</style>
+
+</head>
+<body>
+<div class="flag" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="read">
+    <div class="eyebrow">Le Café de 7h · démonstration pour RS AUTO 77 · 26 novembre 2026</div>
+    <h1>Léa, votre créatrice de contenu <em>TikTok</em></h1>
+    <p class="lead">Léa a regardé vos 321 vidéos TikTok. Elle vous dit ce qui marche, ce qu'il faut publier la semaine prochaine, écrit chaque vidéo plan par plan et monte vos récaps à partir de vos propres images. Vous filmez, vous relisez, vous publiez.</p>
+  </header>
+
+  <section aria-labelledby="t-chiffres">
+    <h2 id="t-chiffres" class="read">Votre compte en 4 chiffres</h2>
+    <div class="tiles">
+      <div class="tile"><b>321</b><span>vidéos publiées depuis juin 2025</span></div>
+      <div class="tile"><b>4,67 M</b><span>vues au total</span></div>
+      <div class="tile"><b>8 700</b><span>vues pour une vidéo typique (médiane)</span></div>
+      <div class="tile alert"><b>3 330</b><span>vues pour une vidéo typique en novembre</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-marche">
+    <div class="section-head read">
+      <h2 id="t-marche">Ce qui marche sur votre compte</h2>
+      <p>Léa compare la vidéo typique de chaque groupe (la médiane), pour qu'une seule vidéo virale ne fausse pas tout.</p>
+    </div>
+
+    <div class="findings">
+      <article class="finding wide">
+        <h3>Vos vues ont baissé de près des trois quarts depuis l'été</h3>
+        <p>En juillet et août, une vidéo typique faisait 12 000 vues. En novembre, elle en fait 3 330.</p>
+        <div class="chart" id="c-mois" role="img" aria-label="Vues d'une vidéo typique par mois, de décembre 2025 à novembre 2026 : pic à 14 150 en février, 12 000 en juillet, 3 330 en novembre."></div>
+        <details><summary>Voir les chiffres</summary><table id="t-mois"></table></details>
+        <p class="todo">appliquer les points ci-dessous pendant 3 semaines, puis Léa refait le bilan.</p>
+      </article>
+
+      <article class="finding">
+        <h3>Le soir marche, l'après-midi beaucoup moins</h3>
+        <p>Une vidéo publiée entre 17h et 21h fait 9 150 vues, contre 7 400 entre 12h et 17h. Or 11 de vos 30 dernières vidéos sont sorties l'après-midi, contre 1 sur 8 avant.</p>
+        <p class="todo">publier entre 18h et 21h.</p>
+      </article>
+
+      <article class="finding">
+        <h3>Samedi et mercredi sont vos meilleurs jours</h3>
+        <div class="chart" id="c-jours" role="img" aria-label="Vues d'une vidéo typique par jour : samedi 11 600, mercredi 10 400, vendredi 9 017, dimanche 8 185, lundi 8 006, jeudi 7 340, mardi 7 198."></div>
+        <details><summary>Voir les chiffres</summary><table id="t-jours"></table></details>
+        <p class="todo">garder la meilleure voiture de la semaine pour le samedi.</p>
+      </article>
+
+      <article class="finding">
+        <h3>Les voitures entre 2 500 et 4 000 € font le plus de vues</h3>
+        <div class="chart" id="c-prix" role="img" aria-label="Vues d'une vidéo typique par prix affiché : moins de 2 500 euros 9 135, de 2 500 à 3 999 euros 10 800, de 4 000 à 5 999 euros 8 539, 6 000 euros et plus 6 743."></div>
+        <details><summary>Voir les chiffres</summary><table id="t-prix"></table></details>
+        <p class="todo">mettre en avant ces prix sur TikTok ; les voitures plus chères, plutôt sur votre site et Leboncoin.</p>
+      </article>
+
+      <article class="finding">
+        <h3>Vos modèles stars : la Polo et la Yaris</h3>
+        <p>Vos 5 plus grosses vidéos sont toutes des Polo (de 117 900 à 178 800 vues). La Yaris fait 13 200 vues en vidéo typique, sur 19 vidéos.</p>
+        <p class="todo">à chaque Polo ou Yaris qui arrive, une vidéo dédiée le jour même.</p>
+      </article>
+
+      <article class="finding">
+        <h3>La garantie et l'adresse dans la légende</h3>
+        <p>Les vidéos dont la légende cite la garantie font 9 500 vues (8 100 sans). Avec l'adresse, 10 400 (8 200 sans). C'est un lien, pas une preuve, mais ça ne coûte rien.</p>
+        <p class="todo">mettre « garantie » et « 7 rue Robert Schuman, Ozoir » dans chaque légende.</p>
+      </article>
+
+      <article class="finding">
+        <h3>Très peu de commentaires</h3>
+        <p>1 commentaire pour 1 000 vues. Or c'est en commentaire qu'un acheteur pose ses questions, et TikTok montre davantage les vidéos dont on parle.</p>
+        <p class="todo">poser une question à l'écran, par exemple « Devinez son prix ».</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-programme">
+    <div class="section-head read">
+      <h2 id="t-programme">Votre programme de la semaine</h2>
+      <p>Du lundi 30 novembre au dimanche 6 décembre : une vidéo par jour au plus, toujours le soir.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="plan">
+        <thead><tr><th>Quand</th><th>La vidéo</th><th>Pourquoi</th></tr></thead>
+        <tbody>
+          <tr><td class="when">Lundi 30 · 18h30</td><td>« Devinez son prix » : une arrivée de la semaine</td><td class="why">Faire commenter : 1 commentaire pour 1 000 vues aujourd'hui.</td></tr>
+          <tr><td class="when">Mercredi 2 · 18h30</td><td>3 voitures à moins de 3 000 € <span class="pill">déjà montée</span></td><td class="why">Mercredi est votre 2ᵉ meilleur jour ; les petits prix sont ce qui marche.</td></tr>
+          <tr><td class="when">Vendredi 4 · 19h</td><td>« Arrivée lundi, vendue mardi »</td><td class="why">Votre record (178 800 vues) est une Polo « vendue en moins de 24 h ».</td></tr>
+          <tr><td class="when">Samedi 5 · 18h</td><td>Toyota Yaris diesel à 3 290 €</td><td class="why">Samedi est votre meilleur jour, la Yaris un de vos modèles stars.</td></tr>
+          <tr><td class="when">Dimanche 6 · 18h</td><td>Face caméra : « Une garantie sur une voiture à 3 000 €, c'est sérieux ? »</td><td class="why">Les légendes qui parlent de garantie font plus de vues : on en fait un sujet.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-video">
+    <div class="section-head read">
+      <h2 id="t-video">La vidéo de mercredi, déjà montée par Léa</h2>
+    </div>
+    <div class="video-row">
+      <div class="phone"><video src="recap-3-voitures.mp4" poster="affiche.jpg" controls playsinline muted preload="metadata" aria-label="Vidéo : 3 voitures à moins de 3 000 euros chez RS Auto 77"></video></div>
+      <div class="video-text">
+        <p>Léa l'a faite à partir de trois de vos vidéos de novembre : la Citroën C3 Pluriel, le C4 Picasso et le Scénic. 25 secondes, au format TikTok, à vos couleurs.</p>
+        <ul>
+          <li><b>En haut</b>, le modèle, les infos et le prix en grand : la zone que TikTok ne cache pas.</li>
+          <li><b>Au milieu</b>, vos images de la voiture, sans vos anciennes étiquettes.</li>
+          <li><b>Votre logo</b> en bas de chaque voiture, et votre emblème sur la carte de fin avec l'adresse et les horaires.</li>
+          <li><b>Sans son</b> : vous choisissez un son tendance dans TikTok au moment de publier.</li>
+        </ul>
+        <p class="note">Avant de publier, vérifiez que les trois voitures sont toujours en vente.</p>
+        <div class="row"><b>Légende</b><div style="display:grid;gap:8px;min-width:0"><p class="caption" id="cap-mer">3 voitures à moins de 3 000 € cette semaine chez RS AUTO 77 👇
+Citroën C3 Pluriel, boîte auto, 173 100 km, garantie : 2 990 €
+Citroën C4 Picasso, boîte auto, 214 000 km, garantie : 2 990 €
+Renault Scénic 2 diesel, 196 000 km : 1 990 €
+7 rue Robert Schuman, Ozoir-la-Ferrière · lundi–samedi 10h–19h, sans rendez-vous</p><button class="copy" type="button" data-copy="cap-mer">Copier la légende</button></div></div>
+        <div class="row"><b>Hashtags</b><p class="tags">#voitureoccasion #petitprix #ozoir #77 #garage #pourtoi</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-scripts">
+    <div class="section-head read">
+      <h2 id="t-scripts">Les 4 autres vidéos, écrites plan par plan</h2>
+      <p>Il ne reste qu'à filmer avec le téléphone. Chaque plan dure 2 à 3 secondes.</p>
+    </div>
+    <div class="scripts">
+
+      <article class="script">
+        <div class="script-head"><h3>« Devinez son prix »</h3><span class="day">Lundi 30 · 18h30 · 25 s</span></div>
+        <div class="script-body">
+          <div class="row"><b>Pourquoi</b><p>Une question à l'écran fait commenter. Exemple avec la Polo 5 diesel 2017 de vos vidéos : prenez une voiture arrivée cette semaine.</p></div>
+          <div class="row"><b>Accroche 0–2 s</b><p><span class="onscreen">Devinez son prix 👇</span><br>À l'oral : « Polo diesel 2017, 211 000 km. À votre avis, combien ? »</p></div>
+          <div class="row"><b>Plans</b><ol>
+            <li>Trois-quarts avant, la voiture entière.</li>
+            <li>Compteur : 211 000 km.</li>
+            <li>Intérieur, siège conducteur.</li>
+            <li>Carnet d'entretien ou contrôle technique posé sur le siège.</li>
+            <li>Arrière, puis pause sur la voiture : « Réponse dans les commentaires. »</li>
+          </ol></div>
+          <div class="row"><b>Ensuite</b><p>Une heure après, répondez au 1er commentaire avec le prix, et épinglez votre réponse.</p></div>
+          <div class="row"><b>Légende</b><div style="display:grid;gap:8px;min-width:0"><p class="caption" id="cap-lun">Polo 5 diesel 2017, 211 000 km, entretien à jour, garantie. Devinez son prix 👇
+7 rue Robert Schuman, Ozoir-la-Ferrière</p><button class="copy" type="button" data-copy="cap-lun">Copier la légende</button></div></div>
+          <div class="row"><b>Hashtags</b><p class="tags">#polo #volkswagen #voitureoccasion #ozoir #77 #pourtoi</p></div>
+          <div class="row"><b>Son</b><p>Un son tendance de la bibliothèque TikTok, choisi au moment de publier.</p></div>
+        </div>
+      </article>
+
+      <article class="script">
+        <div class="script-head"><h3>« Arrivée lundi, vendue mardi »</h3><span class="day">Vendredi 4 · 19h · 12 s</span></div>
+        <div class="script-body">
+          <div class="row"><b>Pourquoi</b><p>Votre record, 178 800 vues, est une vidéo de 10 secondes : une Polo « vendue en moins de 24 h ». À refaire dès qu'une voiture part vite.</p></div>
+          <div class="row"><b>Accroche 0–2 s</b><p><span class="onscreen">Arrivée lundi. Vendue mardi.</span></p></div>
+          <div class="row"><b>Plans</b><ol>
+            <li>La voiture le jour de son arrivée (reprenez une image de sa vidéo).</li>
+            <li>Les clés tendues au client, sans montrer son visage s'il n'est pas d'accord.</li>
+            <li>La voiture qui sort du parking.</li>
+            <li>Vous, face caméra : « La prochaine arrive demain. »</li>
+          </ol></div>
+          <div class="row"><b>Légende</b><div style="display:grid;gap:8px;min-width:0"><p class="caption" id="cap-ven">Arrivée lundi, vendue mardi 🔑 Merci à notre client pour sa confiance.
+Les prochaines arrivent cette semaine : suivez-nous pour les voir en premier.
+7 rue Robert Schuman, Ozoir-la-Ferrière</p><button class="copy" type="button" data-copy="cap-ven">Copier la légende</button></div></div>
+          <div class="row"><b>Hashtags</b><p class="tags">#vendue #voitureoccasion #ozoir #77 #garage #pourtoi</p></div>
+          <div class="row"><b>Son</b><p>Un son tendance de la bibliothèque TikTok, choisi au moment de publier.</p></div>
+        </div>
+      </article>
+
+      <article class="script">
+        <div class="script-head"><h3>Toyota Yaris diesel à 3 290 €</h3><span class="day">Samedi 5 · 18h · 40 s</span></div>
+        <div class="script-body">
+          <div class="row"><b>Pourquoi</b><p>Samedi est votre meilleur jour, la Yaris fait 13 200 vues en vidéo typique, et 3 290 € tombe dans la tranche de prix qui marche le mieux.</p></div>
+          <div class="row"><b>Accroche 0–2 s</b><p><span class="onscreen">Yaris diesel · 3 290 €</span><br>À l'oral : « Une Yaris diesel, moteur à chaîne, à 3 290 €. »</p></div>
+          <div class="row"><b>Plans</b><ol>
+            <li>Trois-quarts avant, la voiture entière.</li>
+            <li>Compteur : 197 100 km.</li>
+            <li>Capot ouvert : « Moteur à chaîne, pas de courroie de distribution à changer. »</li>
+            <li>Intérieur, puis banquette arrière.</li>
+            <li>Arrière de la voiture.</li>
+            <li>Vous devant la voiture : « Garantie. Venez l'essayer, sans rendez-vous. »</li>
+          </ol></div>
+          <div class="row"><b>Légende</b><div style="display:grid;gap:8px;min-width:0"><p class="caption" id="cap-sam">Toyota Yaris 1.4 D4D 90 ch, 2007, 197 100 km, moteur à chaîne, garantie : 3 290 €
+7 rue Robert Schuman, Ozoir-la-Ferrière · lundi–samedi 10h–19h, sans rendez-vous</p><button class="copy" type="button" data-copy="cap-sam">Copier la légende</button></div></div>
+          <div class="row"><b>Hashtags</b><p class="tags">#toyota #yaris #voitureoccasion #ozoir #77 #pourtoi</p></div>
+          <div class="row"><b>Son</b><p>Un son tendance de la bibliothèque TikTok, choisi au moment de publier.</p></div>
+        </div>
+      </article>
+
+      <article class="script">
+        <div class="script-head"><h3>« Une garantie sur une voiture à 3 000 €, c'est sérieux ? »</h3><span class="day">Dimanche 6 · 18h · 35 s</span></div>
+        <div class="script-body">
+          <div class="row"><b>Pourquoi</b><p>C'est la question que se pose un acheteur de petit prix. Les légendes qui parlent de garantie font déjà plus de vues : on en fait un sujet, face caméra.</p></div>
+          <div class="row"><b>Accroche 0–2 s</b><p><span class="onscreen">Garantie à 3 000 € : sérieux ?</span><br>À l'oral : « On me demande souvent si une garantie sur une voiture à 3 000 €, c'est sérieux. »</p></div>
+          <div class="row"><b>Plans</b><ol>
+            <li>Vous face caméra, devant les voitures.</li>
+            <li>Gros plan sur un carnet d'entretien et un contrôle technique de moins de 6 mois.</li>
+            <li>Capot ouvert sur une voiture du stock : « Distribution, entretien : on vérifie avant de vendre. »</li>
+            <li>Vous : « Et chaque voiture part avec une garantie de 3 mois. » [à préciser par vous : ce qu'elle couvre]</li>
+            <li>Plan large du parking : « 7 rue Robert Schuman, à Ozoir. Venez voir. »</li>
+          </ol></div>
+          <div class="row"><b>Légende</b><div style="display:grid;gap:8px;min-width:0"><p class="caption" id="cap-dim">Une garantie sur une voiture à 3 000 €, c'est sérieux ? Oui, et voilà ce qu'on vérifie avant chaque vente.
+Garantie 3 mois · 7 rue Robert Schuman, Ozoir-la-Ferrière</p><button class="copy" type="button" data-copy="cap-dim">Copier la légende</button></div></div>
+          <div class="row"><b>Hashtags</b><p class="tags">#garantie #voitureoccasion #conseilauto #ozoir #77 #pourtoi</p></div>
+          <div class="row"><b>Son</b><p>Votre voix, sans musique.</p></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="read">
+    <span>Chiffres publics du compte @rsauto.77, relevés le 26 novembre 2026 (vues, j'aime, commentaires et légendes de 321 vidéos). Les voitures citées viennent de vos vidéos récentes : à confirmer avant de publier.</span>
+    <span>Léa est l'assistante IA de contenu du Café de 7h. Elle prépare, vous relisez et vous publiez : rien ne part sans vous.</span>
+    <span>Préparé par Le Café de 7h pour RS AUTO 77.</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var fmt = function (n) { return n.toLocaleString("fr-FR").replace(/ /g, " "); };
+  var NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, text) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function tipFor(box) {
+    var t = document.createElement("div"); t.className = "tip"; t.hidden = true; box.appendChild(t);
+    return {
+      show: function (x, y, txt) { t.textContent = txt; t.style.left = x + "px"; t.style.top = y + "px"; t.hidden = false; },
+      hide: function () { t.hidden = true; }
+    };
+  }
+  function fillTable(id, head, rows) {
+    var t = document.getElementById(id);
+    t.innerHTML = "<tr><th>" + head.join("</th><th>") + "</th></tr>" +
+      rows.map(function (r) { return "<tr><td>" + r.join("</td><td>") + "</td></tr>"; }).join("");
+  }
+  var css = getComputedStyle(document.documentElement);
+  var C = function (v) { return css.getPropertyValue(v).trim(); };
+
+  // 1. Vues d'une vidéo typique par mois (ligne)
+  var mois = [["déc.", 2025, 6530, 10], ["janv.", 2026, 9689, 10], ["févr.", 2026, 14150, 22], ["mars", 2026, 8529, 20],
+    ["avr.", 2026, 6597, 21], ["mai", 2026, 11508, 18], ["juin", 2026, 10048, 26], ["juil.", 2026, 12000, 36],
+    ["août", 2026, 11900, 31], ["sept.", 2026, 7322, 29], ["oct.", 2026, 6274, 16], ["nov.", 2026, 3330, 26]];
+  (function () {
+    var box = document.getElementById("c-mois"), W = 680, H = 240, L = 54, R = 20, T = 26, B = 30;
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H }); box.appendChild(svg);
+    var y = function (v) { return T + (H - T - B) * (1 - v / 15000); };
+    var x = function (i) { return L + (W - L - R) * i / (mois.length - 1); };
+    [0, 5000, 10000, 15000].forEach(function (v) {
+      svg.appendChild(el("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), class: "grid" }));
+      svg.appendChild(el("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end", class: "axis" }, fmt(v)));
+    });
+    mois.forEach(function (m, i) { svg.appendChild(el("text", { x: x(i), y: H - 8, "text-anchor": "middle", class: "axis" }, m[0])); });
+    var d = mois.map(function (m, i) { return (i ? "L" : "M") + x(i) + " " + y(m[2]); }).join(" ");
+    svg.appendChild(el("path", { d: d + " L" + x(mois.length - 1) + " " + y(0) + " L" + x(0) + " " + y(0) + " Z", fill: C("--blue-wash"), stroke: "none" }));
+    svg.appendChild(el("path", { d: d, fill: "none", stroke: C("--blue"), "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+    [[2, "14 150"], [7, "12 000"], [11, "3 330"]].forEach(function (p) {
+      var i = p[0], last = i === mois.length - 1;
+      svg.appendChild(el("circle", { cx: x(i), cy: y(mois[i][2]), r: 5, fill: last ? C("--red") : C("--blue"), stroke: C("--surface"), "stroke-width": 2 }));
+      svg.appendChild(el("text", { x: x(i) + (last ? -8 : 0), y: y(mois[i][2]) - 11, "text-anchor": last ? "end" : "middle", class: "lbl" }, p[1]));
+    });
+    var tip = tipFor(box);
+    mois.forEach(function (m, i) {
+      var hit = el("rect", { x: x(i) - 26, y: T, width: 52, height: H - T - B, fill: "transparent" });
+      var show = function () { var r = box.getBoundingClientRect(), s = r.width / W; tip.show(x(i) * s, y(m[2]) * s, m[0] + " " + m[1] + " · " + fmt(m[2]) + " vues (" + m[3] + " vidéos)"); };
+      hit.addEventListener("mouseenter", show); hit.addEventListener("touchstart", show, { passive: true });
+      hit.addEventListener("mouseleave", tip.hide);
+      svg.appendChild(hit);
+    });
+    fillTable("t-mois", ["Mois", "Vues d'une vidéo typique", "Vidéos"], mois.map(function (m) { return [m[0] + " " + m[1], fmt(m[2]), m[3]]; }));
+  })();
+
+  // Barres (jours, prix) : la barre mise en avant en bleu franc, les autres en bleu doux.
+  function bars(id, tableId, head, data, hi) {
+    var box = document.getElementById(id), W = 340, H = 210, L = 10, R = 10, T = 24, B = 40;
+    var svg = el("svg", { viewBox: "0 0 " + W + " " + H }); box.appendChild(svg);
+    var max = 12000, bw = (W - L - R) / data.length, tip = tipFor(box);
+    var y = function (v) { return T + (H - T - B) * (1 - v / max); };
+    svg.appendChild(el("line", { x1: L, x2: W - R, y1: y(0), y2: y(0), class: "grid" }));
+    data.forEach(function (d, i) {
+      var w = Math.min(34, bw - 8), cx = L + bw * i + bw / 2, top = y(d[1]), h = y(0) - top, on = hi.indexOf(i) >= 0, r = 4;
+      var path = "M" + (cx - w / 2) + " " + y(0) + " V" + (top + r) + " Q" + (cx - w / 2) + " " + top + " " + (cx - w / 2 + r) + " " + top +
+        " H" + (cx + w / 2 - r) + " Q" + (cx + w / 2) + " " + top + " " + (cx + w / 2) + " " + (top + r) + " V" + y(0) + " Z";
+      svg.appendChild(el("path", { d: path, fill: on ? C("--blue") : C("--blue-soft") }));
+      // Étiquette sur une ou deux lignes (« 2 500 à|3 999 € ») pour ne jamais se chevaucher.
+      var t = el("text", { x: cx, y: y(0) + 17, "text-anchor": "middle", class: "axis" });
+      d[0].split("|").forEach(function (part, k) { t.appendChild(el("tspan", { x: cx, dy: k ? 14 : 0 }, part)); });
+      svg.appendChild(t);
+      if (on) svg.appendChild(el("text", { x: cx, y: top - 7, "text-anchor": "middle", class: "lbl" }, fmt(d[1])));
+      var hit = el("rect", { x: cx - bw / 2, y: T - 10, width: bw, height: H - T - B + 10, fill: "transparent" });
+      var show = function () { var rr = box.getBoundingClientRect(), s = rr.width / W; tip.show(cx * s, top * s, d[2] + " · " + fmt(d[1]) + " vues (" + d[3] + " vidéos)"); };
+      hit.addEventListener("mouseenter", show); hit.addEventListener("touchstart", show, { passive: true });
+      hit.addEventListener("mouseleave", tip.hide);
+      svg.appendChild(hit);
+    });
+    fillTable(tableId, head, data.map(function (d) { return [d[2], fmt(d[1]), d[3]]; }));
+  }
+  bars("c-jours", "t-jours", ["Jour", "Vues d'une vidéo typique", "Vidéos"],
+    [["lun.", 8006, "lundi", 54], ["mar.", 7198, "mardi", 51], ["mer.", 10400, "mercredi", 48], ["jeu.", 7340, "jeudi", 48],
+     ["ven.", 9017, "vendredi", 39], ["sam.", 11600, "samedi", 55], ["dim.", 8185, "dimanche", 26]], [2, 5]);
+  bars("c-prix", "t-prix", ["Prix affiché", "Vues d'une vidéo typique", "Vidéos"],
+    [["moins de|2 500 €", 9135, "moins de 2 500 €", 23], ["2 500 à|3 999 €", 10800, "de 2 500 à 3 999 €", 73],
+     ["4 000 à|5 999 €", 8539, "de 4 000 à 5 999 €", 26], ["6 000 €|et plus", 6743, "6 000 € et plus", 17]], [1]);
+
+  // Boutons « Copier la légende »
+  document.querySelectorAll(".copy").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var p = document.getElementById(b.getAttribute("data-copy")), txt = p.textContent;
+      var done = function () { b.textContent = "Copiée"; setTimeout(function () { b.textContent = "Copier la légende"; }, 2000); };
+      var select = function () { var r = document.createRange(); r.selectNodeContents(p); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Sélectionnée : copiez-la"; };
+      try { navigator.clipboard.writeText(txt).then(done, select); } catch (e) { select(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
